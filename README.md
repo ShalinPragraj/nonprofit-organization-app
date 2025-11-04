@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="app/src/main/res/drawable/logo_newlife.png" width="310" height="310" alt="New Life Baby Home Logo">
+  <img src="app/src/main/res/drawable/axonix_logo.png" width="310" height="290" alt="Axonix Logo">
+</p>
+
+<h1 align="center">New Life Baby Home</h1>
+<p align="center">
+  A community-focused Android application that helps connect donors, volunteers, and the New Life Baby Home NPO.<br>
+  <em>Built with love by Team Axonix</em>
+</p>
+
 # New Life Baby Home Mobile Application
 
 
@@ -238,13 +249,21 @@ https://github.com/st10039022/Frontend.git
 ---
 
 
-## 10. AI Assistance Disclosure
+## 10. Tech Stack
 
+- **Language:** Kotlin  
+- **Framework:** Android Jetpack  
+- **Database:** Firebase Firestore (NoSQL)  
+- **Backend:** Cloud Firestore Rules (secured with Admin Key)  
+- **Build Tool:** Gradle (KTS)  
+- **Version Control:** Git + GitHub  
+- **CI/CD:** GitHub Actions (automated build & lint checks)  
+- **Design Tool:** Figma  
+- **Architecture Pattern:** MVVM-inspired separation of concerns
 
-ChatGPT (**GPT-5**) was used to:
+---
 
-- Assist in text clarity, formatting, and layout consistency
+## 11. License
 
-- Debug XML styling/layout issues
-
-- Coding Assistance.
+This project was developed for educational purposes under The Independent Institute of Education (IIE).  
+All rights reserved © 2025 New Life Baby Home & Team Axonix.
