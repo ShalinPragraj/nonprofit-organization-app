@@ -249,13 +249,21 @@ https://github.com/st10039022/Frontend.git
 ---
 
 
-## 10. AI Assistance Disclosure
+## 10. Tech Stack
 
+- **Language:** Kotlin  
+- **Framework:** Android Jetpack  
+- **Database:** Firebase Firestore (NoSQL)  
+- **Backend:** Cloud Firestore Rules (secured with Admin Key)  
+- **Build Tool:** Gradle (KTS)  
+- **Version Control:** Git + GitHub  
+- **CI/CD:** GitHub Actions (automated build & lint checks)  
+- **Design Tool:** Figma  
+- **Architecture Pattern:** MVVM-inspired separation of concerns
 
-ChatGPT (**GPT-5**) was used to:
+---
 
-- Assist in text clarity, formatting, and layout consistency
+## 11. License
 
-- Debug XML styling/layout issues
-
-- Coding Assistance
+This project was developed for educational purposes under The Independent Institute of Education (IIE).  
+All rights reserved © 2025 New Life Baby Home & Team Axonix.
