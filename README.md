@@ -247,4 +247,4 @@ ChatGPT (**GPT-5**) was used to:
 
 - Debug XML styling/layout issues
 
-- Coding Assistance
+- Coding Assistance.
